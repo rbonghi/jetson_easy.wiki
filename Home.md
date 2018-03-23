@@ -6,6 +6,7 @@ The main script is called `biddibi_boddibi_boo.sh` and you can setup in one shot
 
 * update & dist-upgrade & upgrade
 * Install Jetson performance service
+  * [jetson_release](jetson_release)
 * Set hostname
 * Install ROS
 * Install USB and ACM driver
