@@ -11,7 +11,7 @@ The main script is called `biddibi_boddibi_boo.sh` and you can setup in one shot
 * **Install Jetson release and performance service**
   * [**jetson_variables**](jetson_variables) - This script generate the easy environment variables to know which is your Hardware version of the Jetson and which Jetpack you have already installed
   * [**jetson_release**](jetson_release) - The command show the status and all information about your NVIDIA Jetson
-  * jetson_performance - This service load jetson_clock look like a service
+  * [**jetson_performance**](jetson_performance) - This service load `jetson_clock.sh` has a linux service
 * Set hostname
 * Install ROS
 * Install USB and ACM driver
