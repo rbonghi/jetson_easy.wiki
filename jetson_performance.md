@@ -41,3 +41,14 @@ nvidia@tegra-ubuntu:~$ ./jetson_clock.sh
 ```
 ## NVIDIA Jetson TK1
 This service is coming soon
+
+# Enable service
+Turns the service on, on the next reboot or on the next start event. It persists after reboot.
+```bash
+nvidia@tegra-ubuntu:~$ sudo systemctl enable jetson_performance.service
+```
+# Disable service
+Turns the service off on the next reboot or on the next stop event. It persists after reboot.
+```bash
+nvidia@tegra-ubuntu:~$ sudo systemctl disable jetson_performance.service
+```
