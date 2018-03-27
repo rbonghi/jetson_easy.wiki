@@ -1,4 +1,8 @@
-This is a service to control the clock in your NVIDIA Jetson without run the function `~/jetson_clock.sh`.
+This is a service to control the clock in your NVIDIA Jetson without run the function `~/jetson_clock.sh`. The command to control this service are:
+* [Start](#Start)
+* [Stop](#Stop)
+* [Enable](#Enable)
+* [Disable](#Disable)
 
 # Start
 The jetson_performance start with this command:
