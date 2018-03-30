@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Biddibi Boddibi Boo](Biddibi-Boddibi-Boo)
+  * Options
   * **Modules**:
     1. Update & Dist-Upgrade and Upgrade
     2. **Jetson variables, release and performance**
@@ -10,9 +11,10 @@
     7. GIT --global
     8. Install packages
   * How to add a new module
+
+***
+
 * **Jetson variables, release and performance**
   * [jetson_variables](jetson_variables)
   * [jetson_release](jetson_release)
   * [jetson_performance](jetson_performance)
-  
-
