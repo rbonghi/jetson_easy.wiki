@@ -10,3 +10,7 @@ nvidia@tegra-ubuntu:~$ https://github.com/rbonghi/jetson_easy.git
 nvidia@tegra-ubuntu:~$ cd jetson_easy
 nvidia@tegra-ubuntu:~/jetson_easy$ ./biddibi_boddibi_boo.sh
 ```
+
+[NVIDIA]: https://www.nvidia.com/
+[NVIDIA Jetson]: http://www.nvidia.com/object/embedded-systems-dev-kits-modules.html
+[ROS]: http://www.ros.org/
