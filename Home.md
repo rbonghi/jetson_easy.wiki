@@ -1,17 +1,12 @@
- Welcome to the Jetson Easy wiki!
+The idea of this project is automatically update and setup your [NVIDIA Jetson][NVIDIA Jetson] [TK1, TX1, TX2, TX2i] embedded board without wait a lot of time. Visit the [Official website](http://rnext.it/project/jetson-easy/)
 
-The idea of this project is automatically update and setup your NVIDIA Jetson [TK1, TX1, TX2, iTX2] embedded board without wait a lot of time.
+Main features:
+* [**Biddibi Boddibi Boo**](Biddibi-Boddibi-Boo) is an automatic  NVIDIA Jetson installer, from update&upgrade, patch the kernel or install [ROS][ROS]
+* The [**Jetson_performance**](jetson_performance) is a service to control the performance of the board, [**jetson_variables**](jetson_variables) add new environments variables and [**jetson_release**](jetson_release) show the information about the board.
 
-The main script is called `biddibi_boddibi_boo.sh` and you can setup in one shot all your board. The shell script execute:
-
-* **Update & Distribution upgrade & Upgrade**
-  
-  Update, upgrade and distribution upgrade the NVIDIA Jetson in only one shot
-
-* **Install Jetson release and performance service**
-  * [**jetson_variables**](jetson_variables) - This script generate the easy environment variables to know which is your Hardware version of the Jetson and which Jetpack you have already installed
-  * [**jetson_release**](jetson_release) - The command show the status and all information about your NVIDIA Jetson
-  * [**jetson_performance**](jetson_performance) - This service load `jetson_clock.sh` has a linux service
-* Set hostname
-* Install ROS
-* Install USB and ACM driver
+If you want start with this toolkit you can write on the bash of your board:
+```console
+nvidia@tegra-ubuntu:~$ https://github.com/rbonghi/jetson_easy.git
+nvidia@tegra-ubuntu:~$ cd jetson_easy
+nvidia@tegra-ubuntu:~/jetson_easy$ ./biddibi_boddibi_boo.sh
+```
