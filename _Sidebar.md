@@ -1,0 +1,18 @@
+* [Home](Home)
+* [Biddibi Boddibi Boo](Biddibi-Boddibi-Boo)
+  * **Modules**:
+    1. Update & Dist-Upgrade and Upgrade
+    2. **Jetson variables, release and performance**
+    3. Patch the kernel
+    4. Kernel update
+    5. Set hostname
+    6. Install ROS
+    7. GIT --global
+    8. Install packages
+  * How to add a new module
+* **Jetson variables, release and performance**
+  * [jetson_variables](jetson_variables)
+  * [jetson_release](jetson_release)
+  * [jetson_performance](jetson_performance)
+  
+
