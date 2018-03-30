@@ -11,7 +11,7 @@
     7. GIT --global
     8. Install packages
   * How to add a new module
-  * DEBUG mode
+  * [DEBUG mode](DEBUG-mode)
 
 ***
 
