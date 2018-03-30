@@ -4,7 +4,7 @@
   * Configuration file
   * **Modules**:
     1. Update & Dist-Upgrade and Upgrade
-    2. **Jetson variables, release and performance**
+    2. [Jetson variables, release and performance](Jetson_variables jetson_release jetson_performance)
     3. Patch the kernel
     4. Kernel update
     5. Set hostname
@@ -16,7 +16,7 @@
 
 ***
 
-* **Jetson variables, release and performance**
+* [**Jetson variables, release and performance**](Jetson_variables jetson_release jetson_performance)
   * [jetson_variables](jetson_variables)
   * [jetson_release](jetson_release)
   * [jetson_performance](jetson_performance)
