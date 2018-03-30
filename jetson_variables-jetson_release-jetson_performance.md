@@ -8,22 +8,30 @@ If you want install or uninstall **jetson_easy** without use [Biddibi Boddibi Bo
 If you want use only the installer go in `jetson_easy/jetson` folder and run `./install_jetson_easy.sh`. (Require **SUDO**)
 ```console
 nvidia@tegra-ubuntu:~$ cd ~/jetson_easy/jetson
-nvidia@tegra-ubuntu:~/jetson_easy$ ./install_jetson_easy.sh
+nvidia@tegra-ubuntu:~/jetson_easy/jetson$ ./install_jetson_easy.sh
 ```
-This script install:
-* Copy the folder `jetson` in `/etc/jetson_easy`
-* Link the file `jetson_release.sh` in `/usr/local/bin/jetson_release.sh`
-* Copy the file `jetson_performance.sh` in `/etc/init.d/jetson_performance`
-* Link `jetson_clocks.sh` in `/etc/jetson_easy/jetson_clocks.sh`
-* Add the service `jetson_performance` in **update-rc.d**
-* Start the service `jetson_performance`
+This script install in order:
+1. Copy the folder `jetson` in `/etc/jetson_easy`
+2. Link the file `jetson_release.sh` in `/usr/local/bin/jetson_release.sh`
+3. Copy the file `jetson_performance.sh` in `/etc/init.d/jetson_performance`
+4. Link `jetson_clocks.sh` in `/etc/jetson_easy/jetson_clocks.sh`
+5. Add the service `jetson_performance` in **update-rc.d**
+6. Start the service `jetson_performance`
 
 # Uninstaller
+To uninstall the jetson_easy scripts go `jetson_easy/jetson` folder and run `./uninstall_jetson_easy.sh`. (Require **SUDO**)
 ```console
-nvidia@tegra-ubuntu:~$ https://github.com/rbonghi/jetson_easy.git
-nvidia@tegra-ubuntu:~$ cd jetson_easy
-nvidia@tegra-ubuntu:~/jetson_easy$ ./biddibi_boddibi_boo.sh
+nvidia@tegra-ubuntu:~$ cd ~/jetson_easy/jetson
+nvidia@tegra-ubuntu:~/jetson_easy/jetson$ ./uninstall_jetson_easy.sh
 ```
+This script uninstall in order:
+1. If run stop the service `jetson_performance`
+2. Remove the service `jetson_performance` from **update-rc.d**
+3. Unlink `/etc/jetson_easy/jetson_clocks.sh`
+4. Remove `/etc/init.d/jetson_performance`
+5. Unlink `/usr/local/bin/jetson_release.sh`
+6. Remove the folder `/etc/jetson_easy`
+
 
 [jetson_variables]: https://github.com/rbonghi/jetson_easy/wiki/jetson_variables
 [jetson_release]: https://github.com/rbonghi/jetson_easy/wiki/jetson_release
