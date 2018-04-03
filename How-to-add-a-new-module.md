@@ -53,7 +53,7 @@ script_load_default()
 
 ## Special options
 If inside your module you set
-````bash
+```bash
 MODULES_REQUIRE_REBOOT=1
 ```
 after install the `biddibi_boddibi_boo.sh` script will be reboot the board
