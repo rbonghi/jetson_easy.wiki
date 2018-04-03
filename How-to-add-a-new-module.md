@@ -6,7 +6,10 @@ example: `foo/foo.sh`
 The required variables inside the module are:
 * **MODULE_NAME** - The short name of the module, it will be shown in the configuration menu.
 * **MODULE_DESCRIPTION** - A long description about the functionality of the module
-* **MODULE_DEFAULT** - If set at 1 this module is used in default
+* **MODULE_DEFAULT** - Status of the module
+   * -1 = Module unloaded
+   * 0 = Module loaded, but not required by default
+   * 1 = Module loaded and used by default
 
 The optional functions are:
 * script_run
@@ -47,3 +50,10 @@ script_load_default()
     FOO=1
 }
 ```
+
+## Special options
+If inside your module you set
+````bash
+MODULES_REQUIRE_REBOOT=1
+```
+after install the `biddibi_boddibi_boo.sh` script will be reboot the board
