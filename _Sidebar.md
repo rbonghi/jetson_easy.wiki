@@ -4,7 +4,7 @@
  * Options
  * Configuration file
  * **Modules**:
-   1. Update & Dist-Upgrade and Upgrade
+   1. ***Update & Dist-Upgrade and Upgrade***
    2. [Jetson variables, release and performance](jetson_variables-jetson_release-jetson_performance)
    3. Patch the kernel
    4. Kernel update
