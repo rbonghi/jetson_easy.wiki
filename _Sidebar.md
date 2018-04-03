@@ -6,8 +6,8 @@
  * **Modules**:
    1. ***Update & Dist-Upgrade and Upgrade***
    2. [Jetson variables, release and performance](jetson_variables-jetson_release-jetson_performance)
-   3. Patch the kernel
-   4. Kernel update
+   3. [Patch jetpack](Patch-jetpack)
+   4. [Kernel update](Kernel-update)
    5. Set hostname
    6. Install ROS
    7. GIT --global
