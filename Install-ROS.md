@@ -1,4 +1,4 @@
-This module install 
+This module install ROS on your NVIDIA Jetson. You can select your ROS version in your board and enable or disable to setup the ROS workspace in your home folder.
 
 ## Variables stored
 This module save the configuration information in your setup folder with:
