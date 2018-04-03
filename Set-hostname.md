@@ -7,7 +7,7 @@ To work this module update in:
 After this script the module require a **reboot** of your NVIDIA Jetson
 
 ## Variables stored
-In your setup folder after save the 
+The information about the new hostname is written in your setup file in:
 ```bash
 NEW_HOSTNAME
 ```
