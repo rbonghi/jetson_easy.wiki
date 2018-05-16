@@ -6,7 +6,7 @@ Main features:
 
 If you want start with this toolkit you can write on the bash of your board:
 ```console
-nvidia@tegra-ubuntu:~$ https://github.com/rbonghi/jetson_easy.git
+nvidia@tegra-ubuntu:~$ git clone https://github.com/rbonghi/jetson_easy.git
 nvidia@tegra-ubuntu:~$ cd jetson_easy
 nvidia@tegra-ubuntu:~/jetson_easy$ ./biddibi_boddibi_boo.sh
 ```
