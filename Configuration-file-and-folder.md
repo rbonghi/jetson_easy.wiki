@@ -48,7 +48,14 @@ For other information you can follow this tutorial to build your file: [rosws_tu
 
 # Add extra script
 
-To build your extra script 
+To build your extra script you must follow the example below.
+It is important to write the script and call with the same name of the project, and follow the required rules.
+
+```
+{NAME}/
+   - setup.txt
+   - X-{NAME}.sh (optional)
+```
 
 Example of extra script file to write for your project:
 ```bash
@@ -66,13 +73,10 @@ MODULE_OPTIONS=("RUN" "STOP")
 # Default value when you run the script
 MODULE_DEFAULT="STOP"
 
-# You MUST write all your script inside this function called with the name: script_run()
+# You MUST write all your script inside this
+#  function called with the name: script_run()
 script_run()
 {
     echo "Extra script!"
 }
 ```
-
-
-
-
