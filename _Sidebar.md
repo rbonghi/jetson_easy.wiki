@@ -2,7 +2,7 @@
 
 [**Biddibi Boddibi Boo**](Biddibi-Boddibi-Boo)
  * Options
- * Configuration file
+ * [Configuration file](Configuration-file-and-folder)
  * **Modules**:
    1. ***Update & Dist-Upgrade and Upgrade***
    2. [Jetson variables, release and performance](jetson_variables-jetson_release-jetson_performance)
