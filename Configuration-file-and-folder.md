@@ -1,0 +1,1 @@
+The **jetson_easy** store all data in a folder called "**config**" inside that is written a file **setup.txt**
