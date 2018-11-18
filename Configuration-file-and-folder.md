@@ -12,8 +12,7 @@ config/
 
 ## Personalize configuration file
 
-If you want personalize your script you can edit the name 
-
+If you want personalize your script you can rename the folder name and add extra options for your NVIDIA Jetson, following the tree (chaging **{NAME}** with your new folder name)
 ```
 {NAME}/
    - setup.txt
@@ -21,8 +20,7 @@ If you want personalize your script you can edit the name
    - {project}.rosinstall (optional)
 ```
 
-Suggested step:
-
+To build your personalized configuration file, I suggest to follow this steps:
 1. Launch **./biddibi_boddibi_boo.sh**
 2. **Save** the configuration
 3. **Close** the script
