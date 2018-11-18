@@ -50,6 +50,29 @@ For other information you can follow this tutorial to build your file: [rosws_tu
 
 To build your extra script 
 
+Example of extra script file to write for your project:
+```bash
+#!/bin/bash
+
+#################################
+# ALL This variables are optional
+#################################
+# This is the name of the module
+MODULE_NAME="I'm an extra script!"
+# Description of your script
+MODULE_DESCRIPTION="Description of your extra script"
+# Option availables
+MODULE_OPTIONS=("RUN" "STOP")
+# Default value when you run the script
+MODULE_DEFAULT="STOP"
+
+# You MUST write all your script inside this function called with the name: script_run()
+script_run()
+{
+    echo "Extra script!"
+}
+```
+
 
 
 
