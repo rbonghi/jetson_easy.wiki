@@ -7,6 +7,9 @@ config/
    - X-config.sh (optional)
    - {project}.rosinstall (optional)
 ```
+If you want write an extra script or add your ROS .rosinstall file in your project follow the this guides:
+* [Add an extra script](Configuration-file-and-folder#add-extra-script)
+* [Add ws-tool script](Configuration-file-and-folder#add-ws-tool-script)
 
 ## setup.txt
 
