@@ -8,13 +8,19 @@ config/
    - {project}.rosinstall (optional)
 ```
 
-
-
 If you want write an extra script or add your ROS .rosinstall file in your project follow the this guides:
 * [Add ws-tool script](Configuration-file-and-folder#add-ws-tool-script)
 * [Add an extra script](Configuration-file-and-folder#add-extra-script)
 
+You can load your project directly from the project finder inside the **./biddibi_boddibi_boo.sh** script the screen look like this:
+![ROS ws-tool](../images/folder_finder.jpg)
+
 ## setup.txt
+
+The setup file is a collection of all required variables to install and run your jetson script with the default configuration:
+![ROS ws-tool](../images/setup_file.png)
+
+You can edit manually inside the setup file or you can see the update of your project after every save on the GUI
 
 ## Personalize configuration file
 
@@ -35,6 +41,8 @@ To build your personalized configuration file, I suggest to follow this steps:
 # Add ws-tool script
 
 If in your NVIDIA Jetson you want add an extra .rosinstall file following [ROS wstool](http://wiki.ros.org/wstool) you can add the file in the config folder and when the system run in the "ROS" configuration you can select your file like this image:
+
+![ROS ws-tool](../images/ros-wstools.jpg)
 
 For other information you can follow this tutorial to build your file: [rosws_tutorial](http://docs.ros.org/independent/api/rosinstall/html/rosws_tutorial.html)
 
