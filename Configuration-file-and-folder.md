@@ -13,7 +13,7 @@ If you want write an extra script or add your ROS .rosinstall file in your proje
 * [Add an extra script](Configuration-file-and-folder#add-extra-script)
 
 You can load your project directly from the project finder inside the **./biddibi_boddibi_boo.sh** script the screen look like this:
-![ROS ws-tool](../images/folder_finder.jpg)
+![ROS ws-tool](images/folder_finder.jpg)
 
 ## setup.txt
 
