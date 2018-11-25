@@ -26,9 +26,9 @@ options,
    -r|--reboot | If required, force automatically the reboot
 ```
 
-[jetson_variables]: https://github.com/rbonghi/jetson_easy/wiki/jetson_variables
-[jetson_release]: https://github.com/rbonghi/jetson_easy/wiki/jetson_release
-[jetson_performance]: https://github.com/rbonghi/jetson_easy/wiki/jetson_performance
+[jetson_variables]: https://github.com/rbonghi/jetson_stats/wiki/jetson_variables
+[jetson_release]: https://github.com/rbonghi/jetson_stats/wiki/jetson_release
+[jetson_performance]: https://github.com/rbonghi/jetson_stats/wiki/jetson_performance
 [NVIDIA]: https://www.nvidia.com/
 [NVIDIA Jetson]: http://www.nvidia.com/object/embedded-systems-dev-kits-modules.html
 [ROS]: http://www.ros.org/
