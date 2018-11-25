@@ -2,7 +2,7 @@ The idea of this project is automatically update and setup your [NVIDIA Jetson][
 
 Main features:
 * [**Biddibi Boddibi Boo**](Biddibi-Boddibi-Boo) is an automatic  NVIDIA Jetson installer, from update&upgrade, patch the kernel or install [ROS][ROS]
-* The [**Jetson_performance**](jetson_performance) is a service to control the performance of the board, [**jetson_variables**](jetson_variables) add new environments variables and [**jetson_release**](jetson_release) show the information about the board.
+* The [**Jetson_performance**](https://github.com/rbonghi/jetson_stats/wiki/jetson_performance) is a service to control the performance of the board, [**jetson_variables**](https://github.com/rbonghi/jetson_stats/wiki/jetson_variables) add new environments variables and [**jetson_release**](https://github.com/rbonghi/jetson_stats/wiki/jetson_release) show the information about the board.
 
 If you want start with this toolkit you can write on the bash of your board:
 ```console
