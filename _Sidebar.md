@@ -21,10 +21,11 @@
 
 ***
 
-[**Jetson variables, release and performance**](jetson_variables-jetson_release-jetson_performance)
-* [jetson_variables](jetson_variables)
-* [jetson_release](jetson_release)
-* [jetson_performance](jetson_performance)
+[**jtop, Jetson variables, release and performance**](https://github.com/rbonghi/jetson_stats/wiki)
+* [jtop](https://github.com/rbonghi/jetson_stats/wiki/jtop)
+* [jetson_variables](https://github.com/rbonghi/jetson_stats/wiki/jetson_variables)
+* [jetson_release](https://github.com/rbonghi/jetson_stats/wiki/jetson_release)
+* [jetson_performance](https://github.com/rbonghi/jetson_stats/wiki/jetson_performance)
 
 ***
 
