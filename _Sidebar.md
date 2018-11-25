@@ -5,7 +5,7 @@
  * [Configuration file](Configuration-file-and-folder)
  * **Modules**:
    1. ***Update & Dist-Upgrade and Upgrade***
-   2. [Jetson variables, release and performance](jetson_variables-jetson_release-jetson_performance)
+   2. [Jetson variables, release and performance](https://github.com/rbonghi/jetson_stats/wiki)
    3. [Patch jetpack](Patch-jetpack)
    4. [Kernel update](Kernel-update)
    5. [Set hostname](Set-hostname)
